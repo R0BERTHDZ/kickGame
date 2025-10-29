@@ -1,0 +1,67 @@
+*{
+    box-sizing:border-box /* El padding y border no aumentan el tamaño total del elemento */
+}
+
+body {
+    margin: 0; /* Elimina los márgenes predeterminados del navegador */
+    font-family: Arial, Helvetica, sans-serif;
+    background-image: url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQWsU-30MhVcsOL9HC7hA7F0OQexaNC88gECXgC0ON0v4Tc9JAbEXsALHcDYCWJC8Z8u7k&usqp=CAU');
+    /* PROPIEDADES CLAVE PARA CENTRAR EL JUEGO EN LA PANTALLA */
+    display: flex; /* Habilita el modelo Flexbox */
+    justify-content: center; /* Centra el contenido horizontalmente */
+    align-items: center; /* Centra el contenido verticalmente */
+    min-height: 100vh; /* Asegura que el body use toda la altura visible */
+}
+
+#gameCanvas{
+    display:block; /* Asegura que se muestre como un bloque */
+    border:6px solid red; /* Borde alrededor del lienzo de juego */
+    background:#9ee0a7 /* Color de fondo del terreno */
+}
+
+#ui{
+    position:absolute; /* Permite posicionamiento respecto al contenedor más cercano */
+    left:0;
+    right:0;
+    top:8px;
+    pointer-events:none /* Permite clics/toques a través de la UI hacia el canvas */
+}
+
+#score{
+    position:fixed; /* Posicionamiento fijo respecto a la ventana */
+    right:280px;
+    top:90px;
+    background:rgba(246, 247, 246, 0.7); /* Fondo blanco semi-transparente */
+    padding:16px 20px;
+    border-radius:8px; /* Bordes redondeados */
+    color:rgb(246, 14, 14);
+    font-size:32px;
+    font-style: italic;
+    font-weight: bolder;
+}  
+
+#overlay{
+    position:fixed; /* Posicionamiento fijo respecto a la ventana */
+    left:50%;
+    top:50%;
+    transform:translate(-50%,-50%); /* Centrado: ajusta la posición basándose en el propio tamaño del elemento */
+    text-align:center;
+    pointer-events:auto /* Permite la interacción (clics) para reiniciar */
+}
+
+#overlay.hidden{
+    display:none /* Oculta completamente el mensaje de Game Over */
+}
+
+#gameOver{
+    font-size:80px;                 /* Define el tamaño de la fuente a 48 píxeles (letra grande) */
+    color: red;                     /* Establece el color del texto a rojo intenso */
+    font-weight:900;                /* Hace que el texto sea muy negrita (un grosor alto) */
+    text-shadow:1px 1px 0 #000      /* Añade una sombra de texto negra (desplazada 1px a la derecha y 1px hacia abajo, sin desenfoque) */
+}
+
+#restart{
+    font-size:28px;
+    color:red;
+    margin-top:8px
+}

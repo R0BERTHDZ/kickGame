@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>kick buttowski Game</title>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<div id="ui">
+  <div id="score">SCORE: <span id="scoreVal">0</span></div>
+  <div id="overlay" class="hidden">
+    <div id="gameOver">Game Over</div>
+    <div id="restart">Presiona Enter para reiniciar</div>
+  </div>
+</div>
+<canvas id="gameCanvas" width="1300" height="700"></canvas>
+
+<audio id="audioBgm" src="assets/bgm.wav" loop></audio>
+<audio id="audioJump" src="assets/jump.wav"></audio>
+<audio id="audioCrash" src="assets-crash.wav"></audio>
+
+<script src="script.js"></script>
+</body>
+</html>
